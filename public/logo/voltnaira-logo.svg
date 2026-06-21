@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <g id="bolt-shape" fill="#E5FF00">
+    <path d="M 56 8 L 22.5 53 L 35 53 L 27.5 92 L 61.5 47 L 49 47 Z"/>
+  </g>
+  <g id="naira-lines" stroke="#0F0F11" stroke-width="3.8" stroke-linecap="round">
+    <line id="naira-line-1" x1="23" y1="47" x2="50" y2="47"/>
+    <line id="naira-line-2" x1="22" y1="59" x2="49" y2="59"/>
+  </g>
+</svg>
